@@ -32,10 +32,9 @@ ram.runtime = "250M"
 	[install.domain]
 	type = "domain"
 
-	# waiting for https://github.com/javedh-dev/tracktor/issues/154
-	# [install.path]
-	# type = "path"
-	# default = "/tracktor"
+	[install.path]
+	type = "path"
+	default = "/tracktor"
 
 	[install.init_main_permission]
 	type = "group"
@@ -68,4 +67,4 @@ ram.runtime = "250M"
 	[resources.ports]
 
 	[resources.nodejs]
-	version = "24.14.1"
+	version = "24.24.0"
