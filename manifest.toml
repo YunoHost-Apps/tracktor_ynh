@@ -7,7 +7,7 @@ name = "Tracktor"
 
 description.en = "Vehicle Tracking Management System"
 
-version = "2.2.1~ynh1"
+version = "2.2.3~ynh1"
 
 maintainers = ["ewilly"]
 
@@ -46,8 +46,8 @@ ram.runtime = "250M"
 	[resources.sources]
 
 		[resources.sources.main]
-		url = "https://github.com/javedh-dev/tracktor/archive/refs/tags/2.2.1.tar.gz"
-		sha256 = "f17ac7bdf45abbff03f4eb6f00b647d54d153a30de400175c953d949d306daa4"
+		url = "https://github.com/javedh-dev/tracktor/archive/refs/tags/2.2.3.tar.gz"
+		sha256 = "722306db7d7a0ab6652bd9ebb490c067b83ea7d7271bf7620164be248d7c0abd"
 
 		autoupdate.strategy = "latest_github_release"
 
